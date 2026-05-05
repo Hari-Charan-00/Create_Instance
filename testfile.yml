@@ -1,0 +1,9 @@
+---
+- hosts : all
+  name : testing
+  tasks : 
+    - name: ping
+      ansiblle.builtin.ping:
+    - name: shell check
+      anisble.bulitin.debug:
+        testing

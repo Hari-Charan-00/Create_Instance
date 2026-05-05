@@ -1,0 +1,9 @@
+# Local terraform directory (contains the provider plugins)
+.terraform/
+
+# State files (contains the sensitive 'map' of your infrastructure)
+*.tfstate
+*.tfstate.backup
+
+# Variables files (might contain secrets/passwords)
+*.tfvars
